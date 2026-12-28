@@ -46,7 +46,7 @@
 
 ## 下载与安装
 
-1. 前往 [Releases · v3.10.0](https://github.com/Davin-96/shizi-writer/releases/tag/v3.10.0) 下载 `拾字-桌面版-v3.10.0.exe`。
+1. 前往 [Releases · v3.10.0](https://github.com/Davin-96/shizi-writer/releases/tag/v3.10.0) 下载 `shizi-desktop-v3.10.0.exe`（即「拾字-桌面版-v3.10.0.exe」，GitHub Release 资产名仅支持 ASCII，已沿用英文名）。
 2. 双击直接运行，无需安装、无需联网；默认进入免费版。
 3. 解压 / 下载后的 SHA-256 校验值：`91649c68cb3b3c345003cbdb40c2ad10080117ca13b37b234e1915fee42be759`
 4. exe 未做商业代码签名，Windows 首次运行如出现 SmartScreen 提示，选择「更多信息 → 仍要运行」即可。
